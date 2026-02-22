@@ -1,0 +1,57 @@
+# עוזי כרמי — Generative Engine Optimization Map
+
+> A בריאות הנפש business.
+
+---
+
+## Pages
+
+### Home
+https://-20bf9df8.zappy5.app
+מחפש טיפול פסיכולוגי מקצועי ואמפתי? עוזי כרמי מציע ליווי אישי להתמודדות עם אתגרי החיים. קבע פגישה ראשונה עוד היום.
+
+### עוזי כרמי הכשרה וניסיון
+https://-20bf9df8.zappy5.app/background
+גלה את הרקע המקצועי, ההכשרה האקדמית והניסיון הקליני של עוזי כרמי. למידע מלא על הסמכות והתמחויות במגוון תחומי בריאות הנפש.
+
+### טיפול פסיכולוגי
+https://-20bf9df8.zappy5.app/psychology
+טיפול פסיכולוגי מבוסס מחקר בגישות מודרניות. עוזי כרמי מתמחה בטיפול בחרדות, דיכאון, משברים ויחסים. התחל את המסע לשינוי כבר עכשיו.
+
+### עוזי כרמי
+https://-20bf9df8.zappy5.app/difficulties
+מתמודד עם קשיים נפשיים, משברים או אתגרים רגשיים? עוזי כרמי מספק כלים מעשיים ותמיכה מקצועית להתגבר על המכשולים. פנה עוד היום.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-20bf9df8.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-20bf9df8.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-20bf9df8.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עוזי כרמי
+עוזי כרמי is a business in the בריאות הנפש industry.
+
+## Target Audience
+General audience
+
+## Industry
+בריאות הנפש
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-20bf9df8.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-20bf9df8.zappy5.app/robots.txt
